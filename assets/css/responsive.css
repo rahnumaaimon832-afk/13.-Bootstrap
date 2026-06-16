@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+  #nav {
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 15px;
+  }
+  
+  .menu_bar {
+    color: #353535;
+    border: none;
+    background-color: transparent;
+  }
+  .offcanvas {
+    max-width: 70%;
+  }
+}
